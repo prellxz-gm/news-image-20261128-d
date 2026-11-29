@@ -448,7 +448,7 @@ ALSO = [
     (39, "Canary boat toll confirmed at 14 (27 Nov)", "Reuters"),
     (40, "US stocks: best Thanksgiving week (Fri 27)", "Reuters"),
     (41, "Black Friday sales tracked at $13bn (Fri 27)", "Adobe"),
-    (42, "Spain votes Sun 29; polls put PP ahead", "Reuters"),
+    (42, "Spain votes tomorrow; PP+Vox lead final polls", "Reuters"),
 ]
 assert len(ALSO) == 29, len(ALSO)
 assert len(SCENES) + len(ALSO) == 42
@@ -468,7 +468,7 @@ LIST_END = LY + 22 + 15 * ROW_H
 FY = LIST_END + 4
 d.line([(14, FY), (1010, FY)], fill=LINE, width=1)
 d.text((14, FY + 4),
-       "DATE CHECK — LEFT OUT: Uganda Ebola trial Fri 27 · Kenya cult verdict Fri 27 · US bank failure Fri 27 · German budget Fri 27 · Pacific Archer Thu 26 · Peru heli crash Thu 26/27 · Spain votes Sun 29",
+       "DATE CHECK — LEFT OUT: Uganda Ebola trial Fri 27 · Kenya cult verdict Fri 27 · US bank failure Fri 27 · German budget Fri 27 · Pacific Archer Thu 26 · Peru heli crash Thu 26/27",
        font=font(8, True), fill=(120, 40, 40))
 d.text((14, FY + 17),
        "HOW SURE:  CONFIRMED = 2+ outlets  ·  REPORTED = one outlet  ·  CLAIM = one side, unverified  ·  OFFICIAL = an authority said it",
